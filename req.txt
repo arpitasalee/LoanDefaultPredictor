@@ -1,0 +1,15 @@
+# Core ML Libraries
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.1
+imbalanced-learn==0.12.3
+xgboost==1.7.6
+shap==0.45.1
+matplotlib==3.8.4
+
+# Web UI
+streamlit==1.39.0
+
+# System / Utilities
+tqdm==4.66.5
+joblib==1.4.2
